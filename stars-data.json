@@ -2,60 +2,6 @@
   "version": 1,
   "snapshots": [
     {
-      "timestamp": "2026-10-09T03:18:38.634Z",
-      "totalStars": 14,
-      "repos": [
-        {
-          "fullName": "Adobiz/Adobiz",
-          "name": "Adobiz",
-          "owner": "Adobiz",
-          "stars": 0
-        },
-        {
-          "fullName": "Adobiz/DitingVeritas",
-          "name": "DitingVeritas",
-          "owner": "Adobiz",
-          "stars": 2
-        },
-        {
-          "fullName": "Adobiz/LoRA-MT",
-          "name": "LoRA-MT",
-          "owner": "Adobiz",
-          "stars": 1
-        },
-        {
-          "fullName": "Adobiz/nano-cloud",
-          "name": "nano-cloud",
-          "owner": "Adobiz",
-          "stars": 1
-        },
-        {
-          "fullName": "Adobiz/obsidian-mistake-notebook",
-          "name": "obsidian-mistake-notebook",
-          "owner": "Adobiz",
-          "stars": 1
-        },
-        {
-          "fullName": "Adobiz/Pi-Drive-Hub",
-          "name": "Pi-Drive-Hub",
-          "owner": "Adobiz",
-          "stars": 6
-        },
-        {
-          "fullName": "Adobiz/VibeKeys",
-          "name": "VibeKeys",
-          "owner": "Adobiz",
-          "stars": 3
-        },
-        {
-          "fullName": "SugarCubeConference/CiGA2026GGJ",
-          "name": "CiGA2026GGJ",
-          "owner": "SugarCubeConference",
-          "stars": 0
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-10T02:58:26.422Z",
       "totalStars": 14,
       "repos": [
@@ -3015,6 +2961,66 @@
     },
     {
       "timestamp": "2026-11-29T04:11:27.500Z",
+      "totalStars": 17,
+      "repos": [
+        {
+          "fullName": "Adobiz/Adobiz",
+          "name": "Adobiz",
+          "owner": "Adobiz",
+          "stars": 0
+        },
+        {
+          "fullName": "Adobiz/DitingVeritas",
+          "name": "DitingVeritas",
+          "owner": "Adobiz",
+          "stars": 2
+        },
+        {
+          "fullName": "Adobiz/LoRA-MT",
+          "name": "LoRA-MT",
+          "owner": "Adobiz",
+          "stars": 1
+        },
+        {
+          "fullName": "Adobiz/lossless-atlas",
+          "name": "lossless-atlas",
+          "owner": "Adobiz",
+          "stars": 1
+        },
+        {
+          "fullName": "Adobiz/nano-cloud",
+          "name": "nano-cloud",
+          "owner": "Adobiz",
+          "stars": 1
+        },
+        {
+          "fullName": "Adobiz/obsidian-mistake-notebook",
+          "name": "obsidian-mistake-notebook",
+          "owner": "Adobiz",
+          "stars": 1
+        },
+        {
+          "fullName": "Adobiz/Pi-Drive-Hub",
+          "name": "Pi-Drive-Hub",
+          "owner": "Adobiz",
+          "stars": 8
+        },
+        {
+          "fullName": "Adobiz/VibeKeys",
+          "name": "VibeKeys",
+          "owner": "Adobiz",
+          "stars": 3
+        },
+        {
+          "fullName": "SugarCubeConference/CiGA2026GGJ",
+          "name": "CiGA2026GGJ",
+          "owner": "SugarCubeConference",
+          "stars": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T04:45:12.195Z",
       "totalStars": 17,
       "repos": [
         {
