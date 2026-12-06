@@ -1,59 +1,59 @@
 # Star Tracker Report
 
-**2026-12-05** | Total: **17 stars** | Change: **0**
+**2026-12-06** | Total: **17 stars** | Change: **0**
 
-> Compared to snapshot from 2026-12-04
+> Compared to snapshot from 2026-12-05
 
 ## 📈 Star Trend
 
-![Star history from 2026-08-11 to 2026-12-05: 10 to 17 stars](./charts/star-history.svg)
+![Star history from 2026-08-11 to 2026-12-06: 10 to 17 stars](./charts/star-history.svg)
 
 ### By Repository
 
-![Stars per repository on 2026-12-05: Adobiz/Pi-Drive-Hub with 8 stars, Adobiz/VibeKeys with 3 stars, Adobiz/DitingVeritas with 2 stars, Adobiz/LoRA-MT with 1 stars, Adobiz/lossless-atlas with 1 stars, Adobiz/nano-cloud with 1 stars, Adobiz/obsidian-mistake-notebook with 1 stars, Adobiz/Adobiz with 0 stars, Adobiz/CampusBriefer with 0 stars, SugarCubeConference/CiGA2026GGJ with 0 stars](./charts/comparison.svg)
+![Stars per repository on 2026-12-06: Adobiz/Pi-Drive-Hub with 8 stars, Adobiz/VibeKeys with 3 stars, Adobiz/DitingVeritas with 2 stars, Adobiz/LoRA-MT with 1 stars, Adobiz/lossless-atlas with 1 stars, Adobiz/nano-cloud with 1 stars, Adobiz/obsidian-mistake-notebook with 1 stars, Adobiz/Adobiz with 0 stars, Adobiz/CampusBriefer with 0 stars, SugarCubeConference/CiGA2026GGJ with 0 stars](./charts/comparison.svg)
 
 <details>
 <summary>Individual Repository Charts</summary>
 
 #### Adobiz/Pi-Drive-Hub: 8 ★ (0)
 
-![Star history of Adobiz/Pi-Drive-Hub from 2026-08-11 to 2026-12-05: 1 to 8 stars](./charts/Adobiz-Pi-Drive-Hub.svg)
+![Star history of Adobiz/Pi-Drive-Hub from 2026-08-11 to 2026-12-06: 1 to 8 stars](./charts/Adobiz-Pi-Drive-Hub.svg)
 
 #### Adobiz/VibeKeys: 3 ★ (0)
 
-![Star history of Adobiz/VibeKeys from 2026-10-15 to 2026-12-05: 3 to 3 stars](./charts/Adobiz-VibeKeys.svg)
+![Star history of Adobiz/VibeKeys from 2026-10-16 to 2026-12-06: 3 to 3 stars](./charts/Adobiz-VibeKeys.svg)
 
 #### Adobiz/DitingVeritas: 2 ★ (0)
 
-![Star history of Adobiz/DitingVeritas from 2026-10-15 to 2026-12-05: 2 to 2 stars](./charts/Adobiz-DitingVeritas.svg)
+![Star history of Adobiz/DitingVeritas from 2026-10-16 to 2026-12-06: 2 to 2 stars](./charts/Adobiz-DitingVeritas.svg)
 
 #### Adobiz/LoRA-MT: 1 ★ (0)
 
-![Star history of Adobiz/LoRA-MT from 2026-10-15 to 2026-12-05: 1 to 1 stars](./charts/Adobiz-LoRA-MT.svg)
+![Star history of Adobiz/LoRA-MT from 2026-10-16 to 2026-12-06: 1 to 1 stars](./charts/Adobiz-LoRA-MT.svg)
 
 #### Adobiz/lossless-atlas: 1 ★ (0)
 
-![Star history of Adobiz/lossless-atlas from 2026-10-15 to 2026-12-05: 0 to 1 stars](./charts/Adobiz-lossless-atlas.svg)
+![Star history of Adobiz/lossless-atlas from 2026-10-16 to 2026-12-06: 0 to 1 stars](./charts/Adobiz-lossless-atlas.svg)
 
 #### Adobiz/nano-cloud: 1 ★ (0)
 
-![Star history of Adobiz/nano-cloud from 2026-10-15 to 2026-12-05: 1 to 1 stars](./charts/Adobiz-nano-cloud.svg)
+![Star history of Adobiz/nano-cloud from 2026-10-16 to 2026-12-06: 1 to 1 stars](./charts/Adobiz-nano-cloud.svg)
 
 #### Adobiz/obsidian-mistake-notebook: 1 ★ (0)
 
-![Star history of Adobiz/obsidian-mistake-notebook from 2026-10-15 to 2026-12-05: 1 to 1 stars](./charts/Adobiz-obsidian-mistake-notebook.svg)
+![Star history of Adobiz/obsidian-mistake-notebook from 2026-10-16 to 2026-12-06: 1 to 1 stars](./charts/Adobiz-obsidian-mistake-notebook.svg)
 
 #### Adobiz/Adobiz: 0 ★ (0)
 
-![Star history of Adobiz/Adobiz from 2026-10-15 to 2026-12-05: 0 to 0 stars](./charts/Adobiz-Adobiz.svg)
+![Star history of Adobiz/Adobiz from 2026-10-16 to 2026-12-06: 0 to 0 stars](./charts/Adobiz-Adobiz.svg)
 
 #### Adobiz/CampusBriefer: 0 ★ (0)
 
-![Star history of Adobiz/CampusBriefer from 2026-10-15 to 2026-12-05: 0 to 0 stars](./charts/Adobiz-CampusBriefer.svg)
+![Star history of Adobiz/CampusBriefer from 2026-10-16 to 2026-12-06: 0 to 0 stars](./charts/Adobiz-CampusBriefer.svg)
 
 #### SugarCubeConference/CiGA2026GGJ: 0 ★ (0)
 
-![Star history of SugarCubeConference/CiGA2026GGJ from 2026-10-15 to 2026-12-05: 0 to 0 stars](./charts/SugarCubeConference-CiGA2026GGJ.svg)
+![Star history of SugarCubeConference/CiGA2026GGJ from 2026-10-16 to 2026-12-06: 0 to 0 stars](./charts/SugarCubeConference-CiGA2026GGJ.svg)
 
 </details>
 
@@ -87,7 +87,7 @@
 | Linear Regression | 17 | 17 | 18 | 18 |
 | Weighted Moving Average | 17 | 17 | 18 | 18 |
 
-![Growth forecast from 2026-12-05 to 2027-01-02: 17 stars on 2026-12-05, projected to reach 18 by Linear Regression, 18 by Weighted Moving Average](./charts/forecast.svg)
+![Growth forecast from 2026-12-06 to 2027-01-03: 17 stars on 2026-12-06, projected to reach 18 by Linear Regression, 18 by Weighted Moving Average](./charts/forecast.svg)
 
 ### By Repository
 
@@ -101,7 +101,7 @@
 | Linear Regression | 8 | 8 | 9 | 9 |
 | Weighted Moving Average | 8 | 8 | 9 | 9 |
 
-![Growth forecast of Adobiz/Pi-Drive-Hub from 2026-12-05 to 2027-01-02: 8 stars on 2026-12-05, projected to reach 9 by Linear Regression, 9 by Weighted Moving Average](./charts/forecast-Adobiz-Pi-Drive-Hub.svg)
+![Growth forecast of Adobiz/Pi-Drive-Hub from 2026-12-06 to 2027-01-03: 8 stars on 2026-12-06, projected to reach 9 by Linear Regression, 9 by Weighted Moving Average](./charts/forecast-Adobiz-Pi-Drive-Hub.svg)
 
 </details>
 
@@ -214,7 +214,7 @@
 </details>
 
 ---
-*Generated by [GitHub Star Tracker](https://github.com/fbuireu/github-star-tracker) on 2026-12-05T04:53:33.233Z*
+*Generated by [GitHub Star Tracker](https://github.com/fbuireu/github-star-tracker) on 2026-12-06T04:30:41.268Z*
 <div align="center">
 
 *Made with 🤘 by [Ferran Buireu](https://github.com/fbuireu)*
